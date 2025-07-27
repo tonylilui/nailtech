@@ -5,12 +5,16 @@ import "../App.css";
 
 const Gallery = () => {
   const [selectedDesign, setSelectedDesign] = useState(null);
-  // Placeholder for future filter state
   const [filter, setFilter] = useState("All");
-  const categories = ["All", "French", "Ombre", "Art", "Glitter", "Matte", "Geometric", "Jewel", "Pastel", "Animal"];
+  const categories = [
+    "All",
+    ...Array.from(new Set(nailDesigns.map(d => d.category)))
+  ];
 
-  // For now, all designs are shown; filtering can be added later
-  const filteredDesigns = nailDesigns;
+  const filteredDesigns =
+    filter === "All"
+      ? nailDesigns
+      : nailDesigns.filter((d) => d.category === filter);
 
   return (
     <div className="gallery-container">
@@ -21,7 +25,6 @@ const Gallery = () => {
             key={cat}
             className={`filter-btn${filter === cat ? " active" : ""}`}
             onClick={() => setFilter(cat)}
-            disabled
           >
             {cat}
           </button>
