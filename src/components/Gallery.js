@@ -40,6 +40,7 @@ const Gallery = () => {
             <img src={design.image} alt={design.name} className="design-image" />
             <h3>{design.name}</h3>
             <p>{design.price}</p>
+            <p className="design-slogan">{design.slogan}</p>
           </div>
         ))}
       </div>
