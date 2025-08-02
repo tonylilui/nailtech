@@ -13,10 +13,10 @@ const DesignModal = ({ design, onClose }) => {
         <p>{design.description}</p>
         <p className="modal-price">{design.price}</p>
         <a
-          href={`mailto:your@email.com?subject=Booking: ${design.name}`}
+          href={`/book`}
           className="book-btn"
         >
-          Book this style
+          Book this style {design.name}
         </a>
       </div>
     </div>

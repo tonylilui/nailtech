@@ -48,7 +48,7 @@ const nailDesigns = [
   {
     id: 6,
     name: "Geometric Lines",
-    image: "/images/geo.jpg",
+    image: "/images/geometriclines.png",
     description: "Modern geometric patterns for a trendy look.",
     price: "$47",
     category: "Geometric",
@@ -57,7 +57,7 @@ const nailDesigns = [
   {
     id: 7,
     name: "Jewel Accents",
-    image: "/images/jewel.jpg",
+    image: "/images/jewelaccents.png",
     description: "Nails adorned with sparkling jewel accents.",
     price: "$55",
     category: "Jewel",
@@ -66,7 +66,7 @@ const nailDesigns = [
   {
     id: 8,
     name: "Pastel Dream",
-    image: "/images/pastel.jpg",
+    image: "/images/pasteldream.png",
     description: "Soft pastel shades for a dreamy vibe.",
     price: "$44",
     category: "Pastel",
@@ -75,7 +75,7 @@ const nailDesigns = [
   {
     id: 9,
     name: "Animal Print",
-    image: "/images/animal.jpg",
+    image: "/images/animalprint.png",
     description: "Fun animal print designs for a wild style.",
     price: "$49",
     category: "Animal",
